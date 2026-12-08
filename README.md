@@ -8,8 +8,8 @@ I build high-FPS browser game engines, interactive 3D web experiences, browser-b
 
 [![YouTube](https://shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@cakemanhd)
 [![TikTok](https://shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@cakemanhdofficial)
-[![X](https://shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)]()
-[![Instagram](https://shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](#)
+[![X](https://shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CakemanP)
+[![Instagram](https://shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cakemanhdofficial?knvt=MWt2eTBodjRycXcwdg==)
 
 </div>
 
